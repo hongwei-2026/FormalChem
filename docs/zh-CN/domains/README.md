@@ -9,18 +9,18 @@
 ## 状态摘要
 
 <!-- generated:stats:begin -->
-- **7,852** 条内核验证定理
+- **7,853** 条内核验证定理
 - **380** 个已证条目，共 **380** 条登记
 - **0** 个已审陈述条目 (**0** 条哈希锁定的已审声明)
 - **22** 个登记命名空间（其中 20 个非基础设施域）
 <!-- generated:stats:end -->
 
 <!-- generated:bykind:begin -->
-按条目类型（已验证定理）： `core_library` **7,852** (380 条已证).
+按条目类型（已验证定理）： `core_library` **7,853** (380 条已证).
 <!-- generated:bykind:end -->
 
 <!-- generated:bylayer:begin -->
-按层： 第 1 层 —— 46 条已证条目 / 980 条定理；第 2 层 —— 120 条已证条目 / 2,904 条定理；第 3 层 —— 113 条已证条目 / 1,800 条定理；第 4 层 —— 101 条已证条目 / 2,168 条定理.
+按层： 第 1 层 —— 46 条已证条目 / 980 条定理；第 2 层 —— 120 条已证条目 / 2,904 条定理；第 3 层 —— 113 条已证条目 / 1,800 条定理；第 4 层 —— 101 条已证条目 / 2,169 条定理.
 <!-- generated:bylayer:end -->
 
 两点数字之外的事实。第一，第一版地基目录已关闭：范围内模块均已并入 `ChemPaperLib/`，未并入的少数模块标为超出范围，目录中不再有待做目标。第二，`Megatheorems` 未登记任何公理，因此全部已证条目都处于 `standard_only` 公理配置（`propext`、`Classical.choice`、`Quot.sound`）。
@@ -46,13 +46,13 @@
 | `AnalyticalChemistry` | 3 | 23 | 0 | 395 | 0 |
 | `NuclearAndRadiochemistry` | 3 | 17 | 0 | 268 | 0 |
 | `ComputationalChemistry` | 3 | 24 | 0 | 364 | 0 |
-| `SurfaceAndCatalysis` | 4 | 11 | 0 | 190 | 0 |
+| `SurfaceAndCatalysis` | 4 | 11 | 0 | 191 | 0 |
 | `Electrochemistry` | 4 | 16 | 0 | 367 | 0 |
 | `MaterialsAndSolidState` | 4 | 19 | 0 | 366 | 0 |
 | `PolymerAndSoftMatter` | 4 | 17 | 0 | 433 | 0 |
 | `ChemicalEngineering` | 4 | 17 | 0 | 362 | 0 |
 | `EnvironmentalAndGeochemistry` | 4 | 21 | 0 | 450 | 0 |
-| **合计** | | **380** | **0** | **7,852** | **0** |
+| **合计** | | **380** | **0** | **7,853** | **0** |
 <!-- generated:matrix:end -->
 
 ## 逐域页面（英文）
